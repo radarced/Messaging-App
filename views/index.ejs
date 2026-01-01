@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messaging APP!</title>
+</head>
+<body>
+    <h1>Messaging APP!</h1>
+    <ul>
+        <% _messages.map(message => { %>
+        <li style="list-style: none;">
+            <h3> <%= message.user %></h3>
+            <p> <%= message.text %></p>
+            <h4> <%= message.added %></h4>
+        </li>
+        <% }) %> 
+    </ul>
+    <a href="/new">CLICK ME TO CREATE A NEW MESSAGE!</a>
+</body>
+</html>
